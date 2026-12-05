@@ -1,0 +1,11 @@
+/server/target/
+/runtime/
+/build/
+*.keystore
+*.jks
+*.apk
+*.zip
+*.so
+*.sqlite3*
+*.jsonl
+.env*

@@ -1,0 +1,21 @@
+{
+  "source": "reconstruction-from-gameplay-video",
+  "historical_prices_restored": false,
+  "reconstructed": true,
+  "note": "Rows are indexed tL*3+ty (PropItem, GOD+0x16d8, stride 20). Costs per size come from gameplay videos and are applied to every Treehouse level: Grass ty0 = 10 coins and 240 s (MobileGamesDaily 2018, mgd_part1 05:04, coins 2833->2823, timer 3m59s); Tree ty1 = 80 coins and Thicket ty2 = 120 coins (later-version walkthrough 03:49-03:56). Times for ty1/ty2 (480/720 s) are a size-scaled reconstruction: the later video showed Tree at about 16 s, a different balance version. XP stays 0. See analysis/obstacle-video-findings-20261025.md. The test client receives the same rows from tools/prepare_test_client.py.",
+  "rows": [
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0},
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0},
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0},
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0},
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0},
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0},
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0},
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0},
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0},
+    {"cost": 10, "seconds": 240, "xp": 0}, {"cost": 80, "seconds": 480, "xp": 0}, {"cost": 120, "seconds": 720, "xp": 0}
+  ],
+  "locations": [],
+  "food_gems": [1, 5, 25, 125, 600],
+  "food_gems_source": "Original InitFromCode GOD+0x58 and GetGemsPriceForFood 0x4eb2bc"
+}

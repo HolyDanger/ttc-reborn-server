@@ -1,0 +1,1842 @@
+{
+  "source": "apk-init-from-code",
+  "time_gems": [
+    1,
+    1,
+    20,
+    260,
+    1000
+  ],
+  "buildings": [
+    {
+      "type": 0,
+      "name": "Treehouse",
+      "squares": 5,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 600,
+          "seconds": 0,
+          "param1": 7000,
+          "param2": 7000,
+          "treehouse_level": 0,
+          "cost": 0,
+          "atlas": 0,
+          "xp": 0
+        },
+        {
+          "health": 3600,
+          "seconds": 30,
+          "param1": 12000,
+          "param2": 12000,
+          "treehouse_level": 0,
+          "cost": 750,
+          "atlas": 0,
+          "xp": 5
+        },
+        {
+          "health": 3900,
+          "seconds": 480,
+          "param1": 15000,
+          "param2": 15000,
+          "treehouse_level": 0,
+          "cost": 8000,
+          "atlas": 0,
+          "xp": 120
+        },
+        {
+          "health": 4200,
+          "seconds": 900,
+          "param1": 60000,
+          "param2": 60000,
+          "treehouse_level": 0,
+          "cost": 40000,
+          "atlas": 0,
+          "xp": 293
+        },
+        {
+          "health": 5000,
+          "seconds": 21600,
+          "param1": 100000,
+          "param2": 100000,
+          "treehouse_level": 0,
+          "cost": 140000,
+          "atlas": 0,
+          "xp": 415
+        },
+        {
+          "health": 6500,
+          "seconds": 86400,
+          "param1": 200000,
+          "param2": 200000,
+          "treehouse_level": 0,
+          "cost": 240000,
+          "atlas": 0,
+          "xp": 587
+        },
+        {
+          "health": 8000,
+          "seconds": 259200,
+          "param1": 250000,
+          "param2": 250000,
+          "treehouse_level": 0,
+          "cost": 425000,
+          "atlas": 0,
+          "xp": 720
+        },
+        {
+          "health": 9000,
+          "seconds": 518400,
+          "param1": 450000,
+          "param2": 450000,
+          "treehouse_level": 0,
+          "cost": 550000,
+          "atlas": 0,
+          "xp": 831
+        },
+        {
+          "health": 11000,
+          "seconds": 518400,
+          "param1": 650000,
+          "param2": 650000,
+          "treehouse_level": 0,
+          "cost": 800000,
+          "atlas": 0,
+          "xp": 929
+        },
+        {
+          "health": 13000,
+          "seconds": 518400,
+          "param1": 750000,
+          "param2": 750000,
+          "treehouse_level": 0,
+          "cost": 1200000,
+          "atlas": 0,
+          "xp": 1099
+        }
+      ],
+      "limits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "type": 1,
+      "name": "Beaver's Dam",
+      "squares": 3,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 0,
+          "seconds": 0,
+          "param1": 1,
+          "param2": 0,
+          "treehouse_level": 1,
+          "cost": 0,
+          "atlas": 19,
+          "xp": 0
+        },
+        {
+          "health": 0,
+          "seconds": 0,
+          "param1": 2,
+          "param2": 500,
+          "treehouse_level": 1,
+          "cost": 0,
+          "atlas": 19,
+          "xp": 75
+        },
+        {
+          "health": 0,
+          "seconds": 0,
+          "param1": 3,
+          "param2": 1000,
+          "treehouse_level": 1,
+          "cost": 0,
+          "atlas": 19,
+          "xp": 600
+        },
+        {
+          "health": 0,
+          "seconds": 0,
+          "param1": 4,
+          "param2": 1500,
+          "treehouse_level": 1,
+          "cost": 0,
+          "atlas": 19,
+          "xp": 1000
+        },
+        {
+          "health": 0,
+          "seconds": 0,
+          "param1": 5,
+          "param2": 2000,
+          "treehouse_level": 1,
+          "cost": 0,
+          "atlas": 19,
+          "xp": 2000
+        }
+      ],
+      "limits": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": 2,
+      "name": "Minivan",
+      "squares": 4,
+      "resource": 2,
+      "levels": [
+        {
+          "health": 450,
+          "seconds": 0,
+          "param1": 12,
+          "param2": 2,
+          "treehouse_level": 1,
+          "cost": 0,
+          "atlas": 5,
+          "xp": 0
+        },
+        {
+          "health": 660,
+          "seconds": 60,
+          "param1": 20,
+          "param2": 2,
+          "treehouse_level": 2,
+          "cost": 4000,
+          "atlas": 5,
+          "xp": 42
+        },
+        {
+          "health": 700,
+          "seconds": 780,
+          "param1": 28,
+          "param2": 2,
+          "treehouse_level": 4,
+          "cost": 125000,
+          "atlas": 5,
+          "xp": 84
+        },
+        {
+          "health": 750,
+          "seconds": 86400,
+          "param1": 36,
+          "param2": 3,
+          "treehouse_level": 6,
+          "cost": 365000,
+          "atlas": 5,
+          "xp": 240
+        },
+        {
+          "health": 800,
+          "seconds": 237600,
+          "param1": 44,
+          "param2": 4,
+          "treehouse_level": 7,
+          "cost": 500000,
+          "atlas": 5,
+          "xp": 415
+        },
+        {
+          "health": 900,
+          "seconds": 453600,
+          "param1": 52,
+          "param2": 5,
+          "treehouse_level": 8,
+          "cost": 700000,
+          "atlas": 5,
+          "xp": 509
+        },
+        {
+          "health": 1000,
+          "seconds": 453600,
+          "param1": 60,
+          "param2": 6,
+          "treehouse_level": 9,
+          "cost": 1050000,
+          "atlas": 5,
+          "xp": 657
+        }
+      ],
+      "limits": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": 3,
+      "name": "Workshop",
+      "squares": 5,
+      "resource": 2,
+      "levels": [
+        {
+          "health": 300,
+          "seconds": 20,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 1,
+          "cost": 150,
+          "atlas": 6,
+          "xp": 4
+        },
+        {
+          "health": 550,
+          "seconds": 360,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 2,
+          "cost": 500,
+          "atlas": 6,
+          "xp": 42
+        },
+        {
+          "health": 600,
+          "seconds": 720,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 2,
+          "cost": 1500,
+          "atlas": 6,
+          "xp": 60
+        },
+        {
+          "health": 650,
+          "seconds": 1080,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 2,
+          "cost": 3500,
+          "atlas": 6,
+          "xp": 84
+        },
+        {
+          "health": 700,
+          "seconds": 1440,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 3,
+          "cost": 17500,
+          "atlas": 6,
+          "xp": 120
+        },
+        {
+          "health": 750,
+          "seconds": 16200,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 4,
+          "cost": 125000,
+          "atlas": 6,
+          "xp": 169
+        },
+        {
+          "health": 800,
+          "seconds": 54000,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 5,
+          "cost": 210000,
+          "atlas": 6,
+          "xp": 240
+        },
+        {
+          "health": 900,
+          "seconds": 172800,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 6,
+          "cost": 365000,
+          "atlas": 6,
+          "xp": 293
+        },
+        {
+          "health": 1000,
+          "seconds": 356400,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 7,
+          "cost": 500000,
+          "atlas": 6,
+          "xp": 415
+        },
+        {
+          "health": 1100,
+          "seconds": 453600,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 8,
+          "cost": 700000,
+          "atlas": 6,
+          "xp": 587
+        },
+        {
+          "health": 1200,
+          "seconds": 648000,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 9,
+          "cost": 1050000,
+          "atlas": 6,
+          "xp": 777
+        }
+      ],
+      "limits": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": 4,
+      "name": "Laboratory",
+      "squares": 5,
+      "resource": 2,
+      "levels": [
+        {
+          "health": 1000,
+          "seconds": 240,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 3,
+          "cost": 2000,
+          "atlas": 7,
+          "xp": 60
+        },
+        {
+          "health": 1100,
+          "seconds": 600,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 4,
+          "cost": 37500,
+          "atlas": 7,
+          "xp": 84
+        },
+        {
+          "health": 1200,
+          "seconds": 27000,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 5,
+          "cost": 60000,
+          "atlas": 7,
+          "xp": 120
+        },
+        {
+          "health": 1300,
+          "seconds": 86400,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 6,
+          "cost": 110000,
+          "atlas": 7,
+          "xp": 207
+        },
+        {
+          "health": 1400,
+          "seconds": 216000,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 7,
+          "cost": 150000,
+          "atlas": 7,
+          "xp": 293
+        },
+        {
+          "health": 1500,
+          "seconds": 453600,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 8,
+          "cost": 200000,
+          "atlas": 7,
+          "xp": 360
+        },
+        {
+          "health": 1600,
+          "seconds": 518400,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 9,
+          "cost": 250000,
+          "atlas": 7,
+          "xp": 415
+        },
+        {
+          "health": 1700,
+          "seconds": 648000,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 9,
+          "cost": 300000,
+          "atlas": 7,
+          "xp": 509
+        },
+        {
+          "health": 1800,
+          "seconds": 907200,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 350000,
+          "atlas": 7,
+          "xp": 587
+        },
+        {
+          "health": 2000,
+          "seconds": 907200,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 400000,
+          "atlas": 7,
+          "xp": 929
+        }
+      ],
+      "limits": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": 5,
+      "name": "Prank School",
+      "squares": 5,
+      "resource": 2,
+      "levels": [
+        {
+          "health": 1000,
+          "seconds": 300,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 4,
+          "cost": 25000,
+          "atlas": 8,
+          "xp": 84
+        },
+        {
+          "health": 1100,
+          "seconds": 27000,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 5,
+          "cost": 210000,
+          "atlas": 8,
+          "xp": 169
+        },
+        {
+          "health": 1200,
+          "seconds": 86400,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 6,
+          "cost": 365000,
+          "atlas": 8,
+          "xp": 240
+        },
+        {
+          "health": 1300,
+          "seconds": 0,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 650000,
+          "atlas": 8,
+          "xp": 293
+        },
+        {
+          "health": 1400,
+          "seconds": 0,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 950000,
+          "atlas": 8,
+          "xp": 415
+        },
+        {
+          "health": 1500,
+          "seconds": 0,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 1400000,
+          "atlas": 8,
+          "xp": 509
+        }
+      ],
+      "limits": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": 6,
+      "name": "Candy Factory",
+      "squares": 3,
+      "resource": 2,
+      "levels": [
+        {
+          "health": 300,
+          "seconds": 20,
+          "param1": 900,
+          "param2": 700,
+          "treehouse_level": 1,
+          "cost": 200,
+          "atlas": 1,
+          "xp": 4
+        },
+        {
+          "health": 650,
+          "seconds": 360,
+          "param1": 1300,
+          "param2": 1200,
+          "treehouse_level": 2,
+          "cost": 500,
+          "atlas": 1,
+          "xp": 30
+        },
+        {
+          "health": 700,
+          "seconds": 660,
+          "param1": 1700,
+          "param2": 2500,
+          "treehouse_level": 2,
+          "cost": 1000,
+          "atlas": 1,
+          "xp": 42
+        },
+        {
+          "health": 800,
+          "seconds": 960,
+          "param1": 2100,
+          "param2": 3500,
+          "treehouse_level": 2,
+          "cost": 2000,
+          "atlas": 1,
+          "xp": 60
+        },
+        {
+          "health": 900,
+          "seconds": 1260,
+          "param1": 2500,
+          "param2": 5000,
+          "treehouse_level": 3,
+          "cost": 10000,
+          "atlas": 1,
+          "xp": 79
+        },
+        {
+          "health": 1000,
+          "seconds": 1560,
+          "param1": 2900,
+          "param2": 7000,
+          "treehouse_level": 4,
+          "cost": 35000,
+          "atlas": 1,
+          "xp": 94
+        },
+        {
+          "health": 1100,
+          "seconds": 1860,
+          "param1": 3300,
+          "param2": 10000,
+          "treehouse_level": 5,
+          "cost": 55000,
+          "atlas": 1,
+          "xp": 120
+        },
+        {
+          "health": 1200,
+          "seconds": 9000,
+          "param1": 3700,
+          "param2": 16000,
+          "treehouse_level": 5,
+          "cost": 60000,
+          "atlas": 1,
+          "xp": 169
+        },
+        {
+          "health": 1300,
+          "seconds": 27000,
+          "param1": 4100,
+          "param2": 23500,
+          "treehouse_level": 6,
+          "cost": 105000,
+          "atlas": 1,
+          "xp": 240
+        },
+        {
+          "health": 1400,
+          "seconds": 64800,
+          "param1": 4500,
+          "param2": 32500,
+          "treehouse_level": 7,
+          "cost": 140000,
+          "atlas": 1,
+          "xp": 360
+        },
+        {
+          "health": 1500,
+          "seconds": 162000,
+          "param1": 4900,
+          "param2": 50000,
+          "treehouse_level": 9,
+          "cost": 300000,
+          "atlas": 1,
+          "xp": 415
+        },
+        {
+          "health": 1600,
+          "seconds": 356400,
+          "param1": 5300,
+          "param2": 70000,
+          "treehouse_level": 10,
+          "cost": 400000,
+          "atlas": 1,
+          "xp": 587
+        }
+      ],
+      "limits": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8
+      ]
+    },
+    {
+      "type": 7,
+      "name": "Candy storage",
+      "squares": 3,
+      "resource": 2,
+      "levels": [
+        {
+          "health": 250,
+          "seconds": 20,
+          "param1": 1000,
+          "param2": 0,
+          "treehouse_level": 1,
+          "cost": 200,
+          "atlas": 2,
+          "xp": 17
+        },
+        {
+          "health": 800,
+          "seconds": 360,
+          "param1": 2000,
+          "param2": 0,
+          "treehouse_level": 2,
+          "cost": 750,
+          "atlas": 2,
+          "xp": 42
+        },
+        {
+          "health": 1000,
+          "seconds": 660,
+          "param1": 8000,
+          "param2": 0,
+          "treehouse_level": 2,
+          "cost": 2000,
+          "atlas": 2,
+          "xp": 51
+        },
+        {
+          "health": 1300,
+          "seconds": 960,
+          "param1": 20000,
+          "param2": 0,
+          "treehouse_level": 3,
+          "cost": 3000,
+          "atlas": 2,
+          "xp": 73
+        },
+        {
+          "health": 1600,
+          "seconds": 1260,
+          "param1": 45000,
+          "param2": 0,
+          "treehouse_level": 3,
+          "cost": 10000,
+          "atlas": 2,
+          "xp": 94
+        },
+        {
+          "health": 1900,
+          "seconds": 1560,
+          "param1": 70000,
+          "param2": 0,
+          "treehouse_level": 4,
+          "cost": 15000,
+          "atlas": 2,
+          "xp": 120
+        },
+        {
+          "health": 2200,
+          "seconds": 1860,
+          "param1": 100000,
+          "param2": 0,
+          "treehouse_level": 4,
+          "cost": 35000,
+          "atlas": 2,
+          "xp": 169
+        },
+        {
+          "health": 2500,
+          "seconds": 9000,
+          "param1": 170000,
+          "param2": 0,
+          "treehouse_level": 5,
+          "cost": 60000,
+          "atlas": 2,
+          "xp": 240
+        },
+        {
+          "health": 2800,
+          "seconds": 27000,
+          "param1": 290000,
+          "param2": 0,
+          "treehouse_level": 6,
+          "cost": 105000,
+          "atlas": 2,
+          "xp": 360
+        },
+        {
+          "health": 3100,
+          "seconds": 27000,
+          "param1": 400000,
+          "param2": 0,
+          "treehouse_level": 8,
+          "cost": 200000,
+          "atlas": 2,
+          "xp": 509
+        },
+        {
+          "health": 3400,
+          "seconds": 162000,
+          "param1": 500000,
+          "param2": 0,
+          "treehouse_level": 9,
+          "cost": 300000,
+          "atlas": 2,
+          "xp": 587
+        },
+        {
+          "health": 4000,
+          "seconds": 356400,
+          "param1": 600000,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 400000,
+          "atlas": 2,
+          "xp": 720
+        }
+      ],
+      "limits": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": 8,
+      "name": "Water sprinkler",
+      "squares": 3,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 850,
+          "seconds": 30,
+          "param1": 250,
+          "param2": 0,
+          "treehouse_level": 2,
+          "cost": 250,
+          "atlas": 11,
+          "xp": 34
+        },
+        {
+          "health": 900,
+          "seconds": 420,
+          "param1": 265,
+          "param2": 0,
+          "treehouse_level": 2,
+          "cost": 2500,
+          "atlas": 11,
+          "xp": 60
+        },
+        {
+          "health": 950,
+          "seconds": 780,
+          "param1": 280,
+          "param2": 0,
+          "treehouse_level": 3,
+          "cost": 12500,
+          "atlas": 11,
+          "xp": 84
+        },
+        {
+          "health": 1050,
+          "seconds": 1140,
+          "param1": 300,
+          "param2": 0,
+          "treehouse_level": 4,
+          "cost": 45000,
+          "atlas": 11,
+          "xp": 120
+        },
+        {
+          "health": 1200,
+          "seconds": 10800,
+          "param1": 360,
+          "param2": 0,
+          "treehouse_level": 5,
+          "cost": 75000,
+          "atlas": 11,
+          "xp": 189
+        },
+        {
+          "health": 1300,
+          "seconds": 32400,
+          "param1": 400,
+          "param2": 0,
+          "treehouse_level": 6,
+          "cost": 125000,
+          "atlas": 11,
+          "xp": 240
+        },
+        {
+          "health": 1550,
+          "seconds": 86400,
+          "param1": 500,
+          "param2": 0,
+          "treehouse_level": 7,
+          "cost": 175000,
+          "atlas": 11,
+          "xp": 293
+        },
+        {
+          "health": 1600,
+          "seconds": 162000,
+          "param1": 550,
+          "param2": 0,
+          "treehouse_level": 8,
+          "cost": 250000,
+          "atlas": 11,
+          "xp": 415
+        },
+        {
+          "health": 1650,
+          "seconds": 226800,
+          "param1": 580,
+          "param2": 0,
+          "treehouse_level": 9,
+          "cost": 375000,
+          "atlas": 11,
+          "xp": 509
+        },
+        {
+          "health": 1700,
+          "seconds": 453600,
+          "param1": 700,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 500000,
+          "atlas": 11,
+          "xp": 657
+        }
+      ],
+      "limits": [
+        0,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5
+      ]
+    },
+    {
+      "type": 9,
+      "name": "Tower (Cat tree)",
+      "squares": 3,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 1100,
+          "seconds": 20,
+          "param1": 36,
+          "param2": 0,
+          "treehouse_level": 1,
+          "cost": 200,
+          "atlas": 12,
+          "xp": 4
+        },
+        {
+          "health": 1250,
+          "seconds": 480,
+          "param1": 41,
+          "param2": 0,
+          "treehouse_level": 3,
+          "cost": 7500,
+          "atlas": 12,
+          "xp": 60
+        },
+        {
+          "health": 1400,
+          "seconds": 900,
+          "param1": 65,
+          "param2": 0,
+          "treehouse_level": 4,
+          "cost": 54000,
+          "atlas": 12,
+          "xp": 84
+        },
+        {
+          "health": 1600,
+          "seconds": 10800,
+          "param1": 80,
+          "param2": 0,
+          "treehouse_level": 5,
+          "cost": 90000,
+          "atlas": 12,
+          "xp": 120
+        },
+        {
+          "health": 1700,
+          "seconds": 43200,
+          "param1": 110,
+          "param2": 0,
+          "treehouse_level": 6,
+          "cost": 160000,
+          "atlas": 12,
+          "xp": 169
+        },
+        {
+          "health": 1850,
+          "seconds": 108000,
+          "param1": 125,
+          "param2": 0,
+          "treehouse_level": 7,
+          "cost": 210000,
+          "atlas": 12,
+          "xp": 240
+        },
+        {
+          "health": 1900,
+          "seconds": 194400,
+          "param1": 150,
+          "param2": 0,
+          "treehouse_level": 8,
+          "cost": 300000,
+          "atlas": 12,
+          "xp": 360
+        },
+        {
+          "health": 2000,
+          "seconds": 259200,
+          "param1": 170,
+          "param2": 0,
+          "treehouse_level": 9,
+          "cost": 450000,
+          "atlas": 12,
+          "xp": 509
+        },
+        {
+          "health": 2100,
+          "seconds": 518400,
+          "param1": 190,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 600000,
+          "atlas": 12,
+          "xp": 657
+        }
+      ],
+      "limits": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "type": 10,
+      "name": "Water Catapult Tower",
+      "squares": 3,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 600,
+          "seconds": 240,
+          "param1": 50,
+          "param2": 0,
+          "treehouse_level": 3,
+          "cost": 17500,
+          "atlas": 13,
+          "xp": 60
+        },
+        {
+          "health": 800,
+          "seconds": 780,
+          "param1": 62,
+          "param2": 0,
+          "treehouse_level": 4,
+          "cost": 60000,
+          "atlas": 13,
+          "xp": 84
+        },
+        {
+          "health": 1150,
+          "seconds": 16200,
+          "param1": 80,
+          "param2": 0,
+          "treehouse_level": 5,
+          "cost": 105000,
+          "atlas": 13,
+          "xp": 169
+        },
+        {
+          "health": 1350,
+          "seconds": 43200,
+          "param1": 90,
+          "param2": 0,
+          "treehouse_level": 6,
+          "cost": 175000,
+          "atlas": 13,
+          "xp": 240
+        },
+        {
+          "health": 1500,
+          "seconds": 43200,
+          "param1": 100,
+          "param2": 0,
+          "treehouse_level": 8,
+          "cost": 350000,
+          "atlas": 13,
+          "xp": 360
+        },
+        {
+          "health": 1800,
+          "seconds": 129600,
+          "param1": 110,
+          "param2": 0,
+          "treehouse_level": 9,
+          "cost": 500000,
+          "atlas": 13,
+          "xp": 509
+        },
+        {
+          "health": 2000,
+          "seconds": 226800,
+          "param1": 120,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 700000,
+          "atlas": 13,
+          "xp": 657
+        }
+      ],
+      "limits": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "type": 11,
+      "name": "Water puddle",
+      "squares": 1,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 0,
+          "seconds": 15,
+          "param1": 75,
+          "param2": 40,
+          "treehouse_level": 2,
+          "cost": 100,
+          "atlas": 14,
+          "xp": 3
+        },
+        {
+          "health": 0,
+          "seconds": 15,
+          "param1": 85,
+          "param2": 45,
+          "treehouse_level": 3,
+          "cost": 1500,
+          "atlas": 14,
+          "xp": 3
+        },
+        {
+          "health": 0,
+          "seconds": 15,
+          "param1": 105,
+          "param2": 50,
+          "treehouse_level": 4,
+          "cost": 9000,
+          "atlas": 14,
+          "xp": 3
+        },
+        {
+          "health": 0,
+          "seconds": 15,
+          "param1": 140,
+          "param2": 55,
+          "treehouse_level": 5,
+          "cost": 15000,
+          "atlas": 14,
+          "xp": 3
+        },
+        {
+          "health": 0,
+          "seconds": 15,
+          "param1": 190,
+          "param2": 60,
+          "treehouse_level": 7,
+          "cost": 35000,
+          "atlas": 14,
+          "xp": 3
+        },
+        {
+          "health": 0,
+          "seconds": 15,
+          "param1": 250,
+          "param2": 65,
+          "treehouse_level": 9,
+          "cost": 75000,
+          "atlas": 14,
+          "xp": 3
+        },
+        {
+          "health": 0,
+          "seconds": 15,
+          "param1": 270,
+          "param2": 70,
+          "treehouse_level": 10,
+          "cost": 100000,
+          "atlas": 14,
+          "xp": 3
+        }
+      ],
+      "limits": [
+        0,
+        2,
+        4,
+        8,
+        10,
+        14,
+        18,
+        21,
+        24,
+        27
+      ]
+    },
+    {
+      "type": 12,
+      "name": "Bird House",
+      "squares": 2,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 950,
+          "seconds": 300,
+          "param1": 65,
+          "param2": 60,
+          "treehouse_level": 4,
+          "cost": 60000,
+          "atlas": 16,
+          "xp": 84
+        },
+        {
+          "health": 1125,
+          "seconds": 10800,
+          "param1": 72,
+          "param2": 120,
+          "treehouse_level": 5,
+          "cost": 90000,
+          "atlas": 16,
+          "xp": 120
+        },
+        {
+          "health": 1450,
+          "seconds": 108000,
+          "param1": 80,
+          "param2": 180,
+          "treehouse_level": 7,
+          "cost": 210000,
+          "atlas": 16,
+          "xp": 240
+        },
+        {
+          "health": 1600,
+          "seconds": 518400,
+          "param1": 100,
+          "param2": 240,
+          "treehouse_level": 10,
+          "cost": 600000,
+          "atlas": 16,
+          "xp": 415
+        }
+      ],
+      "limits": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "type": 13,
+      "name": "Water trap",
+      "squares": 2,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 0,
+          "seconds": 21600,
+          "param1": 350,
+          "param2": 1500,
+          "treehouse_level": 6,
+          "cost": 105000,
+          "atlas": 15,
+          "xp": 169
+        },
+        {
+          "health": 0,
+          "seconds": 64800,
+          "param1": 380,
+          "param2": 2500,
+          "treehouse_level": 7,
+          "cost": 140000,
+          "atlas": 15,
+          "xp": 240
+        },
+        {
+          "health": 0,
+          "seconds": 129600,
+          "param1": 400,
+          "param2": 3500,
+          "treehouse_level": 8,
+          "cost": 200000,
+          "atlas": 15,
+          "xp": 293
+        },
+        {
+          "health": 0,
+          "seconds": 194400,
+          "param1": 420,
+          "param2": 4500,
+          "treehouse_level": 9,
+          "cost": 300000,
+          "atlas": 15,
+          "xp": 415
+        },
+        {
+          "health": 0,
+          "seconds": 356400,
+          "param1": 450,
+          "param2": 5500,
+          "treehouse_level": 10,
+          "cost": 400000,
+          "atlas": 15,
+          "xp": 509
+        }
+      ],
+      "limits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "type": 14,
+      "name": "Air defense cannon",
+      "squares": 3,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 2500,
+          "seconds": 43200,
+          "param1": 240,
+          "param2": 0,
+          "treehouse_level": 6,
+          "cost": 210000,
+          "atlas": 17,
+          "xp": 207
+        },
+        {
+          "health": 3500,
+          "seconds": 129600,
+          "param1": 290,
+          "param2": 0,
+          "treehouse_level": 7,
+          "cost": 280000,
+          "atlas": 17,
+          "xp": 293
+        },
+        {
+          "health": 4000,
+          "seconds": 259200,
+          "param1": 350,
+          "param2": 0,
+          "treehouse_level": 8,
+          "cost": 400000,
+          "atlas": 17,
+          "xp": 415
+        },
+        {
+          "health": 5000,
+          "seconds": 356400,
+          "param1": 400,
+          "param2": 0,
+          "treehouse_level": 9,
+          "cost": 600000,
+          "atlas": 17,
+          "xp": 587
+        },
+        {
+          "health": 5500,
+          "seconds": 648000,
+          "param1": 450,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 800000,
+          "atlas": 17,
+          "xp": 831
+        }
+      ],
+      "limits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "type": 15,
+      "name": "Defence shield",
+      "squares": 3,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 2000,
+          "seconds": 86400,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 7,
+          "cost": 210000,
+          "atlas": 18,
+          "xp": 240
+        },
+        {
+          "health": 2500,
+          "seconds": 194400,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 8,
+          "cost": 300000,
+          "atlas": 18,
+          "xp": 293
+        },
+        {
+          "health": 3000,
+          "seconds": 518400,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 600000,
+          "atlas": 18,
+          "xp": 509
+        }
+      ],
+      "limits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "type": 16,
+      "name": "Hero Building",
+      "squares": 5,
+      "resource": 2,
+      "levels": [
+        {
+          "health": 2500,
+          "seconds": 43200,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 3,
+          "cost": 22500,
+          "atlas": 0,
+          "xp": 120
+        },
+        {
+          "health": 3500,
+          "seconds": 86400,
+          "param1": 0,
+          "param2": 0,
+          "treehouse_level": 5,
+          "cost": 90000,
+          "atlas": 0,
+          "xp": 207
+        }
+      ],
+      "limits": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": 17,
+      "name": "Energy Generator",
+      "squares": 3,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 300,
+          "seconds": 20,
+          "param1": 600,
+          "param2": 1000,
+          "treehouse_level": 1,
+          "cost": 200,
+          "atlas": 3,
+          "xp": 4
+        },
+        {
+          "health": 650,
+          "seconds": 600,
+          "param1": 1200,
+          "param2": 2200,
+          "treehouse_level": 2,
+          "cost": 1250,
+          "atlas": 3,
+          "xp": 30
+        },
+        {
+          "health": 900,
+          "seconds": 1140,
+          "param1": 2000,
+          "param2": 4000,
+          "treehouse_level": 3,
+          "cost": 7500,
+          "atlas": 3,
+          "xp": 60
+        },
+        {
+          "health": 1000,
+          "seconds": 1680,
+          "param1": 3000,
+          "param2": 5500,
+          "treehouse_level": 4,
+          "cost": 40000,
+          "atlas": 3,
+          "xp": 94
+        },
+        {
+          "health": 1100,
+          "seconds": 10800,
+          "param1": 4000,
+          "param2": 10000,
+          "treehouse_level": 5,
+          "cost": 75000,
+          "atlas": 3,
+          "xp": 169
+        },
+        {
+          "health": 1200,
+          "seconds": 32400,
+          "param1": 5000,
+          "param2": 15000,
+          "treehouse_level": 6,
+          "cost": 125000,
+          "atlas": 3,
+          "xp": 240
+        },
+        {
+          "health": 1300,
+          "seconds": 86400,
+          "param1": 6000,
+          "param2": 20000,
+          "treehouse_level": 7,
+          "cost": 200000,
+          "atlas": 3,
+          "xp": 360
+        },
+        {
+          "health": 1400,
+          "seconds": 162000,
+          "param1": 7000,
+          "param2": 35000,
+          "treehouse_level": 8,
+          "cost": 250000,
+          "atlas": 3,
+          "xp": 415
+        },
+        {
+          "health": 1500,
+          "seconds": 162000,
+          "param1": 8000,
+          "param2": 50000,
+          "treehouse_level": 9,
+          "cost": 250000,
+          "atlas": 3,
+          "xp": 587
+        },
+        {
+          "health": 1600,
+          "seconds": 162000,
+          "param1": 9000,
+          "param2": 60000,
+          "treehouse_level": 10,
+          "cost": 250000,
+          "atlas": 3,
+          "xp": 831
+        }
+      ],
+      "limits": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5
+      ]
+    },
+    {
+      "type": 18,
+      "name": "Energy storage",
+      "squares": 3,
+      "resource": 0,
+      "levels": [
+        {
+          "health": 250,
+          "seconds": 20,
+          "param1": 1500,
+          "param2": 0,
+          "treehouse_level": 1,
+          "cost": 200,
+          "atlas": 4,
+          "xp": 17
+        },
+        {
+          "health": 800,
+          "seconds": 600,
+          "param1": 15000,
+          "param2": 0,
+          "treehouse_level": 2,
+          "cost": 2500,
+          "atlas": 4,
+          "xp": 42
+        },
+        {
+          "health": 1300,
+          "seconds": 1140,
+          "param1": 45000,
+          "param2": 0,
+          "treehouse_level": 3,
+          "cost": 12500,
+          "atlas": 4,
+          "xp": 73
+        },
+        {
+          "health": 1900,
+          "seconds": 1680,
+          "param1": 150000,
+          "param2": 0,
+          "treehouse_level": 4,
+          "cost": 40000,
+          "atlas": 4,
+          "xp": 120
+        },
+        {
+          "health": 2500,
+          "seconds": 10800,
+          "param1": 225000,
+          "param2": 0,
+          "treehouse_level": 5,
+          "cost": 62500,
+          "atlas": 4,
+          "xp": 240
+        },
+        {
+          "health": 2800,
+          "seconds": 32400,
+          "param1": 325000,
+          "param2": 0,
+          "treehouse_level": 6,
+          "cost": 100000,
+          "atlas": 4,
+          "xp": 293
+        },
+        {
+          "health": 3100,
+          "seconds": 86400,
+          "param1": 375000,
+          "param2": 0,
+          "treehouse_level": 7,
+          "cost": 125000,
+          "atlas": 4,
+          "xp": 509
+        },
+        {
+          "health": 3400,
+          "seconds": 162000,
+          "param1": 450000,
+          "param2": 0,
+          "treehouse_level": 8,
+          "cost": 200000,
+          "atlas": 4,
+          "xp": 587
+        },
+        {
+          "health": 4000,
+          "seconds": 162000,
+          "param1": 800000,
+          "param2": 0,
+          "treehouse_level": 9,
+          "cost": 200000,
+          "atlas": 4,
+          "xp": 720
+        },
+        {
+          "health": 5000,
+          "seconds": 162000,
+          "param1": 1000000,
+          "param2": 0,
+          "treehouse_level": 10,
+          "cost": 200000,
+          "atlas": 4,
+          "xp": 929
+        }
+      ],
+      "limits": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5
+      ]
+    }
+  ]
+}

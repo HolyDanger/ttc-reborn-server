@@ -1,0 +1,97 @@
+[
+  {
+    "type": 0,
+    "name": "Treehouse",
+    "prefix": "treehouse"
+  },
+  {
+    "type": 1,
+    "name": "Beaver's Dam",
+    "prefix": "dam"
+  },
+  {
+    "type": 2,
+    "name": "Minivan",
+    "prefix": "minivan"
+  },
+  {
+    "type": 3,
+    "name": "Workshop",
+    "prefix": "workshop"
+  },
+  {
+    "type": 4,
+    "name": "Laboratory",
+    "prefix": "laboratory"
+  },
+  {
+    "type": 5,
+    "name": "Prank School",
+    "prefix": "prankschool"
+  },
+  {
+    "type": 6,
+    "name": "Candy Factory",
+    "prefix": "candyfactory"
+  },
+  {
+    "type": 7,
+    "name": "Candy storage",
+    "prefix": "candystore"
+  },
+  {
+    "type": 8,
+    "name": "Water sprinkler",
+    "prefix": "sprinkler"
+  },
+  {
+    "type": 9,
+    "name": "Tower (Cat tree)",
+    "prefix": "tower"
+  },
+  {
+    "type": 10,
+    "name": "Water Catapult Tower",
+    "prefix": "catapult"
+  },
+  {
+    "type": 11,
+    "name": "Water puddle",
+    "prefix": "waterpuddle"
+  },
+  {
+    "type": 12,
+    "name": "Bird House",
+    "prefix": "birdhouse"
+  },
+  {
+    "type": 13,
+    "name": "Water trap",
+    "prefix": "watertrap"
+  },
+  {
+    "type": 14,
+    "name": "Air defense cannon",
+    "prefix": "airdefense"
+  },
+  {
+    "type": 15,
+    "name": "Defence shield",
+    "prefix": "shield"
+  },
+  {
+    "type": 16,
+    "name": "Hero Building",
+    "prefix": "herobuilding"
+  },
+  {
+    "type": 17,
+    "name": "Energy Generator",
+    "prefix": "energygenerator"
+  },
+  {
+    "type": 18,
+    "name": "Energy storage",
+    "prefix": "energystorage"
+  }
+]

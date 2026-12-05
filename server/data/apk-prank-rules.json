@@ -1,0 +1,40 @@
+{
+  "note": "Built-in GameObjectData::InitFromCode PrankInfo (GOD+0x1a68) and PrankLevelInfo rows, printed by tools/extract_prank_rules.py from the untouched 1.8.16 APK. levels: build_cost, upgrade_cost (energy), upgrade_seconds, laboratory_level (UnlocksAtLaboratoryLevel), xp.",
+  "pranks": [
+    {"type": 0, "prefix": "rocketman", "unlocker_level": 1, "build_seconds": 0, "levels": [
+      {"build_cost": 0, "upgrade_cost": 0, "upgrade_seconds": 0, "laboratory_level": 2, "xp": 0},
+      {"build_cost": 0, "upgrade_cost": 250000, "upgrade_seconds": 86400, "laboratory_level": 3, "xp": 415},
+      {"build_cost": 0, "upgrade_cost": 500000, "upgrade_seconds": 259200, "laboratory_level": 4, "xp": 587},
+      {"build_cost": 0, "upgrade_cost": 625000, "upgrade_seconds": 259200, "laboratory_level": 5, "xp": 657},
+      {"build_cost": 0, "upgrade_cost": 875000, "upgrade_seconds": 259200, "laboratory_level": 6, "xp": 657},
+      {"build_cost": 0, "upgrade_cost": 1250000, "upgrade_seconds": 259200, "laboratory_level": 7, "xp": 720},
+      {"build_cost": 0, "upgrade_cost": 1500000, "upgrade_seconds": 259200, "laboratory_level": 8, "xp": 777},
+      {"build_cost": 0, "upgrade_cost": 1750000, "upgrade_seconds": 259200, "laboratory_level": 9, "xp": 831},
+      {"build_cost": 0, "upgrade_cost": 2000000, "upgrade_seconds": 259200, "laboratory_level": 10, "xp": 0}
+    ]},
+    {"type": 1, "prefix": "joinforces", "unlocker_level": 10, "build_seconds": 0, "levels": [
+      {"build_cost": 0, "upgrade_cost": 0, "upgrade_seconds": 0, "laboratory_level": 1, "xp": 0},
+      {"build_cost": 0, "upgrade_cost": 500000, "upgrade_seconds": 172800, "laboratory_level": 5, "xp": 0},
+      {"build_cost": 0, "upgrade_cost": 1500000, "upgrade_seconds": 345600, "laboratory_level": 7, "xp": 0}
+    ]},
+    {"type": 2, "prefix": "stickygoo", "unlocker_level": 2, "build_seconds": 0, "levels": [
+      {"build_cost": 0, "upgrade_cost": 0, "upgrade_seconds": 0, "laboratory_level": 3, "xp": 0},
+      {"build_cost": 0, "upgrade_cost": 250000, "upgrade_seconds": 86400, "laboratory_level": 4, "xp": 415},
+      {"build_cost": 0, "upgrade_cost": 375000, "upgrade_seconds": 172800, "laboratory_level": 5, "xp": 509},
+      {"build_cost": 0, "upgrade_cost": 500000, "upgrade_seconds": 259200, "laboratory_level": 6, "xp": 587},
+      {"build_cost": 0, "upgrade_cost": 625000, "upgrade_seconds": 259200, "laboratory_level": 7, "xp": 657},
+      {"build_cost": 0, "upgrade_cost": 750000, "upgrade_seconds": 259200, "laboratory_level": 8, "xp": 720},
+      {"build_cost": 0, "upgrade_cost": 875000, "upgrade_seconds": 259200, "laboratory_level": 9, "xp": 777},
+      {"build_cost": 0, "upgrade_cost": 1000000, "upgrade_seconds": 259200, "laboratory_level": 10, "xp": 0}
+    ]},
+    {"type": 3, "prefix": "invisibilitycloak", "unlocker_level": 3, "build_seconds": 0, "levels": [
+      {"build_cost": 0, "upgrade_cost": 0, "upgrade_seconds": 0, "laboratory_level": 4, "xp": 0},
+      {"build_cost": 0, "upgrade_cost": 125000, "upgrade_seconds": 21600, "laboratory_level": 5, "xp": 509},
+      {"build_cost": 0, "upgrade_cost": 250000, "upgrade_seconds": 86400, "laboratory_level": 6, "xp": 587},
+      {"build_cost": 0, "upgrade_cost": 375000, "upgrade_seconds": 172800, "laboratory_level": 7, "xp": 657},
+      {"build_cost": 0, "upgrade_cost": 500000, "upgrade_seconds": 259200, "laboratory_level": 8, "xp": 720},
+      {"build_cost": 0, "upgrade_cost": 625000, "upgrade_seconds": 259200, "laboratory_level": 9, "xp": 777},
+      {"build_cost": 0, "upgrade_cost": 750000, "upgrade_seconds": 259200, "laboratory_level": 10, "xp": 0}
+    ]}
+  ]
+}

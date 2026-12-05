@@ -1,0 +1,200 @@
+{
+  "note": "Challenge (PvP) opponents: other players' camps seen on scout frames of MobileGamesDaily Part 4 (2018), reconstructed like the campaign camps (scale from the Treehouse fence, about one cell accuracy, moved = pulled inside the APK area or apart). Building levels are not visible and follow the Treehouse. coins/energy are the loot the HUD showed; the client scales them by its own steal factor. rankFactor is the defender/attacker rank ratio implied by the medals shown (+win/-loss) through Rank::CalculateNewRankForAttacker. These are NOT live players and NOT original server data.",
+  "camps": [
+    {"name": "Hidden Camp 164", "playerLevel": 1, "source": "mgd_part4.mp4 10:38", "houseLevel": 0, "coins": 448, "energy": 376, "rankFactor": 0.88, "medalsShown": [8, -17],
+     "buildings": [
+      {"ty": 0, "l": 0, "x": 650, "y": 950},
+      {"ty": 9, "l": 0, "x": 450, "y": 1650},
+      {"ty": 2, "l": 0, "x": 900, "y": 1600},
+      {"ty": 3, "l": 0, "x": 1250, "y": 1050}
+     ],
+     "props": [
+      {"ty": 1, "pT": 1, "x": -350, "y": 650},
+      {"ty": 1, "pT": 1, "x": 50, "y": -250},
+      {"ty": 2, "pT": 4, "x": -700, "y": 1400},
+      {"ty": 2, "pT": 3, "x": -1100, "y": 700},
+      {"ty": 1, "pT": 1, "x": 1450, "y": 350}
+     ]},
+    {"name": "Reedy Camp 347", "playerLevel": 2, "source": "mgd_part4.mp4 06:49", "houseLevel": 1, "coins": 248, "energy": 205, "rankFactor": 0.96, "medalsShown": [11, -14],
+     "buildings": [
+      {"ty": 0, "l": 1, "x": 650, "y": 1050},
+      {"ty": 9, "l": 0, "x": 250, "y": 1050},
+      {"ty": 9, "l": 0, "x": 450, "y": 1650},
+      {"ty": 2, "l": 1, "x": 1000, "y": 1600},
+      {"ty": 3, "l": 1, "x": 1250, "y": 950},
+      {"ty": 7, "l": 1, "x": 550, "y": 650},
+      {"ty": 18, "l": 1, "x": 850, "y": 650}
+     ],
+     "props": [
+      {"ty": 1, "pT": 1, "x": -350, "y": 650},
+      {"ty": 1, "pT": 1, "x": 50, "y": -50},
+      {"ty": 2, "pT": 4, "x": -600, "y": 1400},
+      {"ty": 2, "pT": 3, "x": -1000, "y": 800},
+      {"ty": 1, "pT": 1, "x": 1350, "y": 450}
+     ]},
+    {"name": "Best Camp 672", "playerLevel": 3, "source": "mgd_part4.mp4 06:45", "houseLevel": 1, "coins": 1423, "energy": 843, "rankFactor": 0.987, "medalsShown": [12, -13],
+     "buildings": [
+      {"ty": 0, "l": 1, "x": 850, "y": 1050},
+      {"ty": 9, "l": 0, "x": -150, "y": 1250, "moved": true},
+      {"ty": 9, "l": 0, "x": 650, "y": 1650},
+      {"ty": 8, "l": 1, "x": 150, "y": 1050},
+      {"ty": 17, "l": 1, "x": -50, "y": 1550},
+      {"ty": 17, "l": 1, "x": 450, "y": 950},
+      {"ty": 6, "l": 1, "x": 450, "y": 1250},
+      {"ty": 6, "l": 1, "x": 650, "y": 650},
+      {"ty": 2, "l": 1, "x": 1200, "y": 1600},
+      {"ty": 3, "l": 1, "x": 1450, "y": 1150, "moved": true},
+      {"ty": 7, "l": 1, "x": 1650, "y": 1550},
+      {"ty": 18, "l": 1, "x": 1250, "y": 750}
+     ],
+     "props": [
+      {"ty": 1, "pT": 1, "x": 250, "y": -50},
+      {"ty": 2, "pT": 3, "x": -800, "y": 800},
+      {"ty": 1, "pT": 1, "x": -350, "y": 1650},
+      {"ty": 1, "pT": 1, "x": 1550, "y": 450}
+     ]},
+    {"name": "Kiiooozzjwnhjl", "playerLevel": 3, "source": "mgd_part4.mp4 10:07", "houseLevel": 1, "coins": 1392, "energy": 1563, "rankFactor": 0.88, "medalsShown": [8, -17],
+     "buildings": [
+      {"ty": 0, "l": 1, "x": 950, "y": 1050},
+      {"ty": 9, "l": 0, "x": -50, "y": 1350},
+      {"ty": 9, "l": 0, "x": 750, "y": 1650, "moved": true},
+      {"ty": 8, "l": 1, "x": 550, "y": 950, "moved": true},
+      {"ty": 17, "l": 1, "x": 250, "y": 1050},
+      {"ty": 17, "l": 1, "x": 1650, "y": 1750},
+      {"ty": 7, "l": 1, "x": 250, "y": 1450},
+      {"ty": 7, "l": 1, "x": 450, "y": 1750},
+      {"ty": 6, "l": 1, "x": 150, "y": 1750},
+      {"ty": 18, "l": 1, "x": 550, "y": 1350},
+      {"ty": 2, "l": 1, "x": 1200, "y": 1600},
+      {"ty": 3, "l": 1, "x": 1450, "y": 1150, "moved": true},
+      {"ty": 6, "l": 1, "x": 1450, "y": 750}
+     ],
+     "props": [
+      {"ty": 1, "pT": 1, "x": -50, "y": 650},
+      {"ty": 1, "pT": 1, "x": -350, "y": 1650},
+      {"ty": 1, "pT": 1, "x": 1050, "y": 150},
+      {"ty": 2, "pT": 3, "x": 1400, "y": -100}
+     ]},
+    {"name": "Kalimunz", "playerLevel": 4, "source": "mgd_part4.mp4 04:57", "houseLevel": 1, "coins": 2053, "energy": 2450, "rankFactor": 1.147, "medalsShown": [18, -7],
+     "buildings": [
+      {"ty": 0, "l": 1, "x": 750, "y": 450},
+      {"ty": 9, "l": 0, "x": -50, "y": 850, "moved": true},
+      {"ty": 9, "l": 0, "x": 1150, "y": 850},
+      {"ty": 8, "l": 1, "x": 750, "y": 850, "moved": true},
+      {"ty": 3, "l": 1, "x": 1250, "y": 1250},
+      {"ty": 6, "l": 1, "x": 250, "y": 1050},
+      {"ty": 6, "l": 1, "x": 250, "y": 750, "moved": true},
+      {"ty": 17, "l": 1, "x": 250, "y": 1350},
+      {"ty": 17, "l": 1, "x": 1650, "y": 1350},
+      {"ty": 7, "l": 1, "x": 350, "y": 450},
+      {"ty": 7, "l": 1, "x": 1550, "y": 850},
+      {"ty": 18, "l": 1, "x": -50, "y": 1150},
+      {"ty": 2, "l": 1, "x": 600, "y": 1200}
+     ],
+     "props": [
+      {"ty": 1, "pT": 1, "x": -250, "y": 550},
+      {"ty": 1, "pT": 1, "x": 150, "y": -250},
+      {"ty": 2, "pT": 3, "x": 600, "y": -400},
+      {"ty": 1, "pT": 1, "x": 1450, "y": 350},
+      {"ty": 1, "pT": 1, "x": -550, "y": 1650},
+      {"ty": 2, "pT": 4, "x": -600, "y": 1300}
+     ]},
+    {"name": "Grand Camp 198", "playerLevel": 5, "source": "mgd_part4.mp4 10:12", "houseLevel": 1, "coins": 3940, "energy": 1413, "rankFactor": 1.013, "medalsShown": [13, -12],
+     "buildings": [
+      {"ty": 0, "l": 1, "x": 750, "y": 950},
+      {"ty": 3, "l": 1, "x": 250, "y": 850, "moved": true},
+      {"ty": 9, "l": 0, "x": 650, "y": 1450},
+      {"ty": 9, "l": 0, "x": 950, "y": 1450},
+      {"ty": 8, "l": 1, "x": 1250, "y": 1450},
+      {"ty": 17, "l": 1, "x": -50, "y": 1550},
+      {"ty": 17, "l": 1, "x": 250, "y": 1350},
+      {"ty": 7, "l": 1, "x": 350, "y": 450},
+      {"ty": 7, "l": 1, "x": 1650, "y": 1450},
+      {"ty": 6, "l": 1, "x": 850, "y": 550},
+      {"ty": 6, "l": 1, "x": 950, "y": 250},
+      {"ty": 2, "l": 1, "x": 1200, "y": 900},
+      {"ty": 18, "l": 1, "x": 1650, "y": 1150}
+     ],
+     "props": [
+      {"ty": 1, "pT": 1, "x": -350, "y": 550},
+      {"ty": 1, "pT": 1, "x": 150, "y": -250},
+      {"ty": 2, "pT": 3, "x": 500, "y": -500},
+      {"ty": 1, "pT": 1, "x": 1150, "y": -250},
+      {"ty": 1, "pT": 1, "x": -550, "y": 1650}
+     ]},
+    {"name": "Mellow Camp 582", "playerLevel": 5, "source": "mgd_part4.mp4 09:58", "houseLevel": 2, "coins": 1989, "energy": 3044, "rankFactor": 1.013, "medalsShown": [13, -12],
+     "buildings": [
+      {"ty": 0, "l": 2, "x": 750, "y": 950},
+      {"ty": 3, "l": 2, "x": 250, "y": 950},
+      {"ty": 9, "l": 1, "x": 550, "y": 550},
+      {"ty": 9, "l": 1, "x": 1450, "y": 1150, "moved": true},
+      {"ty": 6, "l": 2, "x": -150, "y": 1450, "moved": true},
+      {"ty": 6, "l": 2, "x": 150, "y": 1450},
+      {"ty": 6, "l": 2, "x": 550, "y": 1750},
+      {"ty": 17, "l": 2, "x": 150, "y": 1750},
+      {"ty": 17, "l": 2, "x": 450, "y": 1350},
+      {"ty": 17, "l": 2, "x": 750, "y": 1350},
+      {"ty": 18, "l": 2, "x": 850, "y": 550, "moved": true},
+      {"ty": 7, "l": 2, "x": 1150, "y": 850},
+      {"ty": 7, "l": 2, "x": 1450, "y": 850},
+      {"ty": 2, "l": 1, "x": 1100, "y": 1400}
+     ],
+     "props": [
+      {"ty": 1, "pT": 1, "x": -250, "y": 650},
+      {"ty": 1, "pT": 1, "x": 150, "y": -150},
+      {"ty": 2, "pT": 4, "x": -500, "y": 1400},
+      {"ty": 2, "pT": 3, "x": -900, "y": 700},
+      {"ty": 1, "pT": 1, "x": 1450, "y": 450}
+     ]},
+    {"name": "Swanky Camp 263", "playerLevel": 6, "source": "mgd_part4.mp4 04:50", "houseLevel": 2, "coins": 3220, "energy": 5520, "rankFactor": 1.173, "medalsShown": [19, -6],
+     "buildings": [
+      {"ty": 0, "l": 2, "x": 750, "y": 1050},
+      {"ty": 4, "l": 0, "x": -50, "y": 1650},
+      {"ty": 3, "l": 2, "x": 50, "y": 850, "moved": true},
+      {"ty": 6, "l": 2, "x": 350, "y": 1550},
+      {"ty": 6, "l": 2, "x": 450, "y": 550},
+      {"ty": 6, "l": 2, "x": 1550, "y": 750},
+      {"ty": 17, "l": 2, "x": -150, "y": 1250},
+      {"ty": 17, "l": 2, "x": 1450, "y": 1350, "moved": true},
+      {"ty": 17, "l": 2, "x": 1150, "y": 1250},
+      {"ty": 7, "l": 2, "x": 350, "y": 1250, "moved": true},
+      {"ty": 7, "l": 2, "x": 750, "y": 550},
+      {"ty": 18, "l": 2, "x": 1050, "y": 650, "moved": true},
+      {"ty": 9, "l": 1, "x": 750, "y": 1650},
+      {"ty": 9, "l": 1, "x": 1550, "y": 1650},
+      {"ty": 8, "l": 2, "x": 1450, "y": 1050},
+      {"ty": 2, "l": 1, "x": 1100, "y": 1600}
+     ],
+     "props": [
+      {"ty": 1, "pT": 1, "x": -150, "y": 750},
+      {"ty": 1, "pT": 1, "x": 250, "y": -50},
+      {"ty": 2, "pT": 3, "x": -800, "y": 800}
+     ]},
+    {"name": "Groovy Camp 208", "playerLevel": 6, "source": "mgd_part4.mp4 09:52", "houseLevel": 2, "coins": 1112, "energy": 927, "rankFactor": 1.0,
+     "buildings": [
+      {"ty": 0, "l": 2, "x": 1050, "y": 1050},
+      {"ty": 4, "l": 0, "x": -150, "y": 450},
+      {"ty": 9, "l": 1, "x": 250, "y": 1750},
+      {"ty": 9, "l": 1, "x": 850, "y": 1750},
+      {"ty": 8, "l": 2, "x": -50, "y": 1750},
+      {"ty": 8, "l": 2, "x": 550, "y": 1750},
+      {"ty": 17, "l": 2, "x": 150, "y": 1250},
+      {"ty": 17, "l": 2, "x": 550, "y": 1250},
+      {"ty": 7, "l": 2, "x": 550, "y": 350},
+      {"ty": 7, "l": 2, "x": 650, "y": 650},
+      {"ty": 18, "l": 2, "x": 350, "y": 950},
+      {"ty": 6, "l": 2, "x": 650, "y": 950, "moved": true},
+      {"ty": 6, "l": 2, "x": 1050, "y": 450},
+      {"ty": 6, "l": 2, "x": 1350, "y": 650, "moved": true},
+      {"ty": 3, "l": 2, "x": 1550, "y": 1050},
+      {"ty": 2, "l": 1, "x": 1600, "y": 1700}
+     ],
+     "props": [
+      {"ty": 1, "pT": 1, "x": 250, "y": -50},
+      {"ty": 2, "pT": 3, "x": -400, "y": -200},
+      {"ty": 1, "pT": 1, "x": 1550, "y": 450},
+      {"ty": 2, "pT": 4, "x": -400, "y": 1400},
+      {"ty": 1, "pT": 1, "x": -950, "y": 1450}
+     ]}
+  ]
+}

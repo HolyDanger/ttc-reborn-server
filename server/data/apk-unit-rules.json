@@ -1,0 +1,1031 @@
+{
+  "source": "apk-init-from-code-static-trace",
+  "note": "Built-in fallback data, not the former downloaded server balance. Training cost and duration are zero in these APK defaults.",
+  "units": [
+    {
+      "type": 0,
+      "name": "Cat With Basket Full Of Ballons",
+      "prefix": "trooper",
+      "housing": 1,
+      "workshop_level": 1,
+      "levels": [
+        {
+          "health": 120,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 14,
+          "alternative_damage": 0,
+          "laboratory_level": 1,
+          "xp": 0
+        },
+        {
+          "health": 150,
+          "upgrade_cost": 2500,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 600,
+          "damage": 19,
+          "alternative_damage": 0,
+          "laboratory_level": 1,
+          "xp": 60
+        },
+        {
+          "health": 175,
+          "upgrade_cost": 50000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 1200,
+          "damage": 23,
+          "alternative_damage": 0,
+          "laboratory_level": 2,
+          "xp": 146
+        },
+        {
+          "health": 220,
+          "upgrade_cost": 87500,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 1500,
+          "damage": 24,
+          "alternative_damage": 0,
+          "laboratory_level": 3,
+          "xp": 207
+        },
+        {
+          "health": 230,
+          "upgrade_cost": 175000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 43200,
+          "damage": 26,
+          "alternative_damage": 0,
+          "laboratory_level": 4,
+          "xp": 268
+        },
+        {
+          "health": 260,
+          "upgrade_cost": 250000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 86400,
+          "damage": 28,
+          "alternative_damage": 0,
+          "laboratory_level": 5,
+          "xp": 360
+        },
+        {
+          "health": 280,
+          "upgrade_cost": 300000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 129600,
+          "damage": 32,
+          "alternative_damage": 0,
+          "laboratory_level": 6,
+          "xp": 415
+        },
+        {
+          "health": 330,
+          "upgrade_cost": 375000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 172800,
+          "damage": 40,
+          "alternative_damage": 0,
+          "laboratory_level": 7,
+          "xp": 509
+        },
+        {
+          "health": 360,
+          "upgrade_cost": 450000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 45,
+          "alternative_damage": 0,
+          "laboratory_level": 8,
+          "xp": 587
+        },
+        {
+          "health": 390,
+          "upgrade_cost": 500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 50,
+          "alternative_damage": 0,
+          "laboratory_level": 9,
+          "xp": 657
+        }
+      ]
+    },
+    {
+      "type": 1,
+      "name": "Cat With Water Gun",
+      "prefix": "blaster",
+      "housing": 2,
+      "workshop_level": 2,
+      "levels": [
+        {
+          "health": 90,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 24,
+          "alternative_damage": 0,
+          "laboratory_level": 1,
+          "xp": 0
+        },
+        {
+          "health": 110,
+          "upgrade_cost": 5000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 600,
+          "damage": 26,
+          "alternative_damage": 0,
+          "laboratory_level": 1,
+          "xp": 84
+        },
+        {
+          "health": 130,
+          "upgrade_cost": 87500,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 1500,
+          "damage": 29,
+          "alternative_damage": 0,
+          "laboratory_level": 2,
+          "xp": 189
+        },
+        {
+          "health": 165,
+          "upgrade_cost": 125000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 21600,
+          "damage": 33,
+          "alternative_damage": 0,
+          "laboratory_level": 3,
+          "xp": 224
+        },
+        {
+          "health": 200,
+          "upgrade_cost": 300000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 129600,
+          "damage": 36,
+          "alternative_damage": 0,
+          "laboratory_level": 4,
+          "xp": 293
+        },
+        {
+          "health": 215,
+          "upgrade_cost": 375000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 172800,
+          "damage": 38,
+          "alternative_damage": 0,
+          "laboratory_level": 5,
+          "xp": 415
+        },
+        {
+          "health": 270,
+          "upgrade_cost": 500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 51,
+          "alternative_damage": 0,
+          "laboratory_level": 6,
+          "xp": 415
+        },
+        {
+          "health": 350,
+          "upgrade_cost": 625000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 60,
+          "alternative_damage": 0,
+          "laboratory_level": 7,
+          "xp": 509
+        },
+        {
+          "health": 400,
+          "upgrade_cost": 750000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 69,
+          "alternative_damage": 0,
+          "laboratory_level": 8,
+          "xp": 657
+        },
+        {
+          "health": 450,
+          "upgrade_cost": 875000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 78,
+          "alternative_damage": 0,
+          "laboratory_level": 9,
+          "xp": 657
+        }
+      ]
+    },
+    {
+      "type": 2,
+      "name": "Cats Under Raincoat",
+      "prefix": "caterpillar",
+      "housing": 4,
+      "workshop_level": 3,
+      "levels": [
+        {
+          "health": 870,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 12,
+          "alternative_damage": 0,
+          "laboratory_level": 1,
+          "xp": 0
+        },
+        {
+          "health": 930,
+          "upgrade_cost": 5000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 600,
+          "damage": 14,
+          "alternative_damage": 1,
+          "laboratory_level": 1,
+          "xp": 103
+        },
+        {
+          "health": 1060,
+          "upgrade_cost": 87500,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 1500,
+          "damage": 16,
+          "alternative_damage": 0,
+          "laboratory_level": 2,
+          "xp": 224
+        },
+        {
+          "health": 1200,
+          "upgrade_cost": 175000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 43200,
+          "damage": 18,
+          "alternative_damage": 0,
+          "laboratory_level": 3,
+          "xp": 254
+        },
+        {
+          "health": 1350,
+          "upgrade_cost": 300000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 129600,
+          "damage": 20,
+          "alternative_damage": 6,
+          "laboratory_level": 4,
+          "xp": 360
+        },
+        {
+          "health": 1450,
+          "upgrade_cost": 375000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 172800,
+          "damage": 22,
+          "alternative_damage": 8,
+          "laboratory_level": 5,
+          "xp": 415
+        },
+        {
+          "health": 1700,
+          "upgrade_cost": 500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 24,
+          "alternative_damage": 0,
+          "laboratory_level": 6,
+          "xp": 509
+        },
+        {
+          "health": 2000,
+          "upgrade_cost": 625000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 26,
+          "alternative_damage": 2,
+          "laboratory_level": 7,
+          "xp": 587
+        },
+        {
+          "health": 2800,
+          "upgrade_cost": 750000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 28,
+          "alternative_damage": 414,
+          "laboratory_level": 8,
+          "xp": 657
+        },
+        {
+          "health": 3500,
+          "upgrade_cost": 875000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 30,
+          "alternative_damage": 0,
+          "laboratory_level": 9,
+          "xp": 720
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "name": "Cat With Buckets",
+      "prefix": "ninja",
+      "housing": 2,
+      "workshop_level": 4,
+      "levels": [
+        {
+          "health": 110,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 20,
+          "alternative_damage": 40,
+          "laboratory_level": 1,
+          "xp": 0
+        },
+        {
+          "health": 120,
+          "upgrade_cost": 3750,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 600,
+          "damage": 22,
+          "alternative_damage": 44,
+          "laboratory_level": 1,
+          "xp": 103
+        },
+        {
+          "health": 130,
+          "upgrade_cost": 75000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 1200,
+          "damage": 24,
+          "alternative_damage": 48,
+          "laboratory_level": 2,
+          "xp": 224
+        },
+        {
+          "health": 150,
+          "upgrade_cost": 125000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 21600,
+          "damage": 26,
+          "alternative_damage": 52,
+          "laboratory_level": 3,
+          "xp": 254
+        },
+        {
+          "health": 170,
+          "upgrade_cost": 250000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 86400,
+          "damage": 30,
+          "alternative_damage": 60,
+          "laboratory_level": 4,
+          "xp": 360
+        },
+        {
+          "health": 190,
+          "upgrade_cost": 300000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 129600,
+          "damage": 34,
+          "alternative_damage": 68,
+          "laboratory_level": 5,
+          "xp": 415
+        },
+        {
+          "health": 210,
+          "upgrade_cost": 375000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 172800,
+          "damage": 38,
+          "alternative_damage": 76,
+          "laboratory_level": 6,
+          "xp": 509
+        },
+        {
+          "health": 230,
+          "upgrade_cost": 500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 42,
+          "alternative_damage": 84,
+          "laboratory_level": 7,
+          "xp": 587
+        },
+        {
+          "health": 250,
+          "upgrade_cost": 625000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 47,
+          "alternative_damage": 94,
+          "laboratory_level": 8,
+          "xp": 657
+        },
+        {
+          "health": 300,
+          "upgrade_cost": 750000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 52,
+          "alternative_damage": 104,
+          "laboratory_level": 9,
+          "xp": 720
+        }
+      ]
+    },
+    {
+      "type": 4,
+      "name": "Water Catapult",
+      "prefix": "slinger",
+      "housing": 6,
+      "workshop_level": 5,
+      "levels": [
+        {
+          "health": 100,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 100,
+          "alternative_damage": 0,
+          "laboratory_level": 1,
+          "xp": 0
+        },
+        {
+          "health": 115,
+          "upgrade_cost": 125000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 21600,
+          "damage": 120,
+          "alternative_damage": 0,
+          "laboratory_level": 2,
+          "xp": 254
+        },
+        {
+          "health": 130,
+          "upgrade_cost": 250000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 86400,
+          "damage": 140,
+          "alternative_damage": 0,
+          "laboratory_level": 3,
+          "xp": 268
+        },
+        {
+          "health": 140,
+          "upgrade_cost": 450000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 160,
+          "alternative_damage": 0,
+          "laboratory_level": 4,
+          "xp": 360
+        },
+        {
+          "health": 150,
+          "upgrade_cost": 625000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 170,
+          "alternative_damage": 0,
+          "laboratory_level": 5,
+          "xp": 509
+        },
+        {
+          "health": 160,
+          "upgrade_cost": 750000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 190,
+          "alternative_damage": 0,
+          "laboratory_level": 6,
+          "xp": 509
+        },
+        {
+          "health": 180,
+          "upgrade_cost": 1000000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 220,
+          "alternative_damage": 0,
+          "laboratory_level": 7,
+          "xp": 587
+        },
+        {
+          "health": 200,
+          "upgrade_cost": 1250000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 240,
+          "alternative_damage": 0,
+          "laboratory_level": 8,
+          "xp": 720
+        },
+        {
+          "health": 220,
+          "upgrade_cost": 1500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 280,
+          "alternative_damage": 0,
+          "laboratory_level": 9,
+          "xp": 777
+        },
+        {
+          "health": 250,
+          "upgrade_cost": 1750000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 350,
+          "alternative_damage": 0,
+          "laboratory_level": 10,
+          "xp": 831
+        }
+      ]
+    },
+    {
+      "type": 5,
+      "name": "Cats In Wingsuit",
+      "prefix": "wingsuit",
+      "housing": 3,
+      "workshop_level": 7,
+      "levels": [
+        {
+          "health": 275,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 60,
+          "alternative_damage": 120,
+          "laboratory_level": 3,
+          "xp": 0
+        },
+        {
+          "health": 290,
+          "upgrade_cost": 300000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 129600,
+          "damage": 63,
+          "alternative_damage": 126,
+          "laboratory_level": 4,
+          "xp": 360
+        },
+        {
+          "health": 320,
+          "upgrade_cost": 450000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 66,
+          "alternative_damage": 132,
+          "laboratory_level": 5,
+          "xp": 509
+        },
+        {
+          "health": 380,
+          "upgrade_cost": 625000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 75,
+          "alternative_damage": 150,
+          "laboratory_level": 6,
+          "xp": 509
+        },
+        {
+          "health": 420,
+          "upgrade_cost": 750000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 80,
+          "alternative_damage": 160,
+          "laboratory_level": 7,
+          "xp": 587
+        },
+        {
+          "health": 460,
+          "upgrade_cost": 875000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 90,
+          "alternative_damage": 180,
+          "laboratory_level": 8,
+          "xp": 720
+        },
+        {
+          "health": 480,
+          "upgrade_cost": 1000000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 100,
+          "alternative_damage": 200,
+          "laboratory_level": 9,
+          "xp": 777
+        },
+        {
+          "health": 530,
+          "upgrade_cost": 1250000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 110,
+          "alternative_damage": 220,
+          "laboratory_level": 10,
+          "xp": 831
+        }
+      ]
+    },
+    {
+      "type": 6,
+      "name": "Cats With Jetpacks",
+      "prefix": "jetpack",
+      "housing": 5,
+      "workshop_level": 6,
+      "levels": [
+        {
+          "health": 230,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 50,
+          "alternative_damage": 0,
+          "laboratory_level": 2,
+          "xp": 0
+        },
+        {
+          "health": 265,
+          "upgrade_cost": 175000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 43200,
+          "damage": 55,
+          "alternative_damage": 0,
+          "laboratory_level": 3,
+          "xp": 293
+        },
+        {
+          "health": 280,
+          "upgrade_cost": 375000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 172800,
+          "damage": 59,
+          "alternative_damage": 0,
+          "laboratory_level": 4,
+          "xp": 415
+        },
+        {
+          "health": 360,
+          "upgrade_cost": 500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 70,
+          "alternative_damage": 0,
+          "laboratory_level": 5,
+          "xp": 509
+        },
+        {
+          "health": 400,
+          "upgrade_cost": 625000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 75,
+          "alternative_damage": 0,
+          "laboratory_level": 6,
+          "xp": 509
+        },
+        {
+          "health": 430,
+          "upgrade_cost": 875000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 120,
+          "alternative_damage": 0,
+          "laboratory_level": 7,
+          "xp": 587
+        },
+        {
+          "health": 470,
+          "upgrade_cost": 1000000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 130,
+          "alternative_damage": 0,
+          "laboratory_level": 8,
+          "xp": 720
+        },
+        {
+          "health": 510,
+          "upgrade_cost": 1250000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 140,
+          "alternative_damage": 0,
+          "laboratory_level": 9,
+          "xp": 777
+        },
+        {
+          "health": 550,
+          "upgrade_cost": 1500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 150,
+          "alternative_damage": 0,
+          "laboratory_level": 10,
+          "xp": 831
+        }
+      ]
+    },
+    {
+      "type": 7,
+      "name": "Healer Angels",
+      "prefix": "healer",
+      "housing": 4,
+      "workshop_level": 8,
+      "levels": [
+        {
+          "health": 330,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 5,
+          "alternative_damage": 0,
+          "laboratory_level": 4,
+          "xp": 0
+        },
+        {
+          "health": 350,
+          "upgrade_cost": 500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 6,
+          "alternative_damage": 0,
+          "laboratory_level": 5,
+          "xp": 415
+        },
+        {
+          "health": 370,
+          "upgrade_cost": 750000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 7,
+          "alternative_damage": 0,
+          "laboratory_level": 6,
+          "xp": 509
+        },
+        {
+          "health": 390,
+          "upgrade_cost": 875000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 8,
+          "alternative_damage": 0,
+          "laboratory_level": 7,
+          "xp": 509
+        },
+        {
+          "health": 410,
+          "upgrade_cost": 1000000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 9,
+          "alternative_damage": 0,
+          "laboratory_level": 8,
+          "xp": 587
+        },
+        {
+          "health": 430,
+          "upgrade_cost": 1250000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 10,
+          "alternative_damage": 0,
+          "laboratory_level": 9,
+          "xp": 657
+        },
+        {
+          "health": 450,
+          "upgrade_cost": 1500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 11,
+          "alternative_damage": 0,
+          "laboratory_level": 10,
+          "xp": 720
+        }
+      ]
+    },
+    {
+      "type": 8,
+      "name": "Cats In A Zeppelin",
+      "prefix": "zeppelin",
+      "housing": 11,
+      "workshop_level": 9,
+      "levels": [
+        {
+          "health": 3600,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 180,
+          "alternative_damage": 0,
+          "laboratory_level": 5,
+          "xp": 0
+        },
+        {
+          "health": 3750,
+          "upgrade_cost": 875000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 190,
+          "alternative_damage": 0,
+          "laboratory_level": 6,
+          "xp": 657
+        },
+        {
+          "health": 4000,
+          "upgrade_cost": 1250000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 210,
+          "alternative_damage": 0,
+          "laboratory_level": 7,
+          "xp": 777
+        },
+        {
+          "health": 4250,
+          "upgrade_cost": 1500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 230,
+          "alternative_damage": 0,
+          "laboratory_level": 8,
+          "xp": 831
+        },
+        {
+          "health": 4500,
+          "upgrade_cost": 1750000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 260,
+          "alternative_damage": 0,
+          "laboratory_level": 9,
+          "xp": 929
+        },
+        {
+          "health": 4500,
+          "upgrade_cost": 2000000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 300,
+          "alternative_damage": 0,
+          "laboratory_level": 10,
+          "xp": 1018
+        }
+      ]
+    },
+    {
+      "type": 9,
+      "name": "Robot",
+      "prefix": "robot",
+      "housing": 8,
+      "workshop_level": 10,
+      "levels": [
+        {
+          "health": 2000,
+          "upgrade_cost": 0,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 0,
+          "damage": 100,
+          "alternative_damage": 0,
+          "laboratory_level": 6,
+          "xp": 0
+        },
+        {
+          "health": 2100,
+          "upgrade_cost": 1000000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 105,
+          "alternative_damage": 0,
+          "laboratory_level": 7,
+          "xp": 587
+        },
+        {
+          "health": 2200,
+          "upgrade_cost": 1250000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 110,
+          "alternative_damage": 0,
+          "laboratory_level": 8,
+          "xp": 657
+        },
+        {
+          "health": 2400,
+          "upgrade_cost": 1500000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 120,
+          "alternative_damage": 0,
+          "laboratory_level": 9,
+          "xp": 720
+        },
+        {
+          "health": 2500,
+          "upgrade_cost": 1750000,
+          "cost": 0,
+          "seconds": 0,
+          "upgrade_seconds": 259200,
+          "damage": 130,
+          "alternative_damage": 0,
+          "laboratory_level": 10,
+          "xp": 777
+        }
+      ]
+    }
+  ]
+}
