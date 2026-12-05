@@ -3,11 +3,11 @@
 A game server for **Talking Tom Camp 1.8.16** (Android), written from scratch in Rust.
 The official servers are long gone. This project brings the game back to a playable state.
 
-**Created by Scleroz.** Discord: `Sclerozi` or `scleroz`.
+**Created by Scleroz.** Discord: `sclerozi`.
 If you use this code, please keep the credit, mention the author and give the repo a ⭐.
 
 💬 **Questions or need help?** If you want to know how something works or need help with anything,
-message me on Discord: `Sclerozi` or `scleroz`.
+message me on Discord: `sclerozi`.
 
 > Fan project, not affiliated with Outfit7. No game files (APK, libraries, assets) are included,
 > you need your own copy of the original APK. Please don't sell access to it.
@@ -61,8 +61,8 @@ and checks of the protocol and the game code (`verify_*.py`, `smoke_protocol.py`
 
 ## Кратко по-русски
 
-Собственный сервер Talking Tom Camp 1.8.16 на Rust. **Автор: Scleroz** (Discord: `Sclerozi` или `scleroz`).
+Собственный сервер Talking Tom Camp 1.8.16 на Rust. **Автор: Scleroz** (Discord: `sclerozi`).
 Работает почти вся одиночная игра: стройка, войска, пранки, герои, кампания, бои, рейды, реплеи, таблица лидеров.
 Осталось: замена Firebase (кланы и чат), выкладка на VPS с HTTPS и настоящий мультиплеер.
 Если используешь код, укажи автора и поставь ⭐.
-💬 Есть вопросы, как что работает, или нужна помощь? Пиши в Discord: `Sclerozi` или `scleroz`.
+💬 Есть вопросы, как что работает, или нужна помощь? Пиши в Discord: `sclerozi`.
